@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="4827c510-fee2-434d-90ed-f51db8844aa1" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="4.283597219408446E-72" />
+      <entry key="MS500" value="5.3255163896734326E-15" />
+      <entry key="S2" value="2.7014095534479295E-4" />
+      <entry key="S5" value="0.03737973107491658" />
+      <entry key="S10" value="0.19333881437909323" />
+      <entry key="S30" value="0.5857820096553207" />
+      <entry key="S60" value="0.847282646702937" />
+      <entry key="M2" value="1.1697223329659703" />
+      <entry key="M5" value="1.9629566347457665" />
+      <entry key="M10" value="5.606620056566469" />
+      <entry key="M15" value="11.605557214530185" />
+      <entry key="M30" value="30.59163307217626" />
+      <entry key="H1" value="54.32798587196139" />
+      <entry key="H2" value="73.94678235980723" />
+      <entry key="H4" value="86.70711069379614" />
+      <entry key="D1" value="99.25360940985814" />
+      <entry key="W1" value="101.60250758323996" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000007575185" />
+      <entry key="S2" value="1.005246241732783" />
+      <entry key="S5" value="1.1224445104352803" />
+      <entry key="S10" value="1.3499207202142798" />
+      <entry key="S30" value="1.704676658871049" />
+      <entry key="S60" value="1.8394506031103717" />
+      <entry key="M2" value="1.9168824518599998" />
+      <entry key="M5" value="2.050438593074717" />
+      <entry key="M10" value="2.5916974117156615" />
+      <entry key="M15" value="3.301690120428987" />
+      <entry key="M30" value="5.0770688988383865" />
+      <entry key="H1" value="6.898325566268596" />
+      <entry key="H2" value="8.239504834056685" />
+      <entry key="H4" value="9.059330116025986" />
+      <entry key="D1" value="9.83404312558166" />
+      <entry key="W1" value="9.976056021953605" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.2651258876152062E-10" />
+      <entry key="MS500" value="0.010481579886284589" />
+      <entry key="S2" value="0.3216840637387298" />
+      <entry key="S5" value="0.7443839978867627" />
+      <entry key="S10" value="1.2597987779241258" />
+      <entry key="S30" value="2.159123376036643" />
+      <entry key="S60" value="2.614041191844481" />
+      <entry key="M2" value="3.048215828312416" />
+      <entry key="M5" value="3.994683263925196" />
+      <entry key="M10" value="8.173165153432913" />
+      <entry key="M15" value="14.871815524419059" />
+      <entry key="M30" value="35.621454241960905" />
+      <entry key="H1" value="61.18445458870501" />
+      <entry key="H2" value="82.15789249649742" />
+      <entry key="H4" value="95.74982784087298" />
+      <entry key="D1" value="109.0844891662249" />
+      <entry key="W1" value="111.57810116191756" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3Lq87UGs3Vazt2pySganvcpSpSe" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "JUnit.BikeTest.bikeCanBeTurnedOff.executor": "Run",
+    "JUnit.BikeTest.bikeCanBeTurnedOn.executor": "Run",
+    "JUnit.BikeTest.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "true",
+    "Repository.Attach.JavaDocs": "true",
+    "Repository.Attach.Sources": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/semi/IdeaProjects/projectOnBike/src/Main.java"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.BikeTest">
+    <configuration name="BikeTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="projectOnBike" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="BikeTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BikeTest.bikeCanBeTurnedOff" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="projectOnBike" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="BikeTest" />
+      <option name="METHOD_NAME" value="bikeCanBeTurnedOff" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BikeTest.bikeCanBeTurnedOn" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="projectOnBike" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="BikeTest" />
+      <option name="METHOD_NAME" value="bikeCanBeTurnedOn" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.BikeTest" />
+        <item itemvalue="JUnit.BikeTest.bikeCanBeTurnedOff" />
+        <item itemvalue="JUnit.BikeTest.bikeCanBeTurnedOn" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2df11533d9fe-intellij.indexing.shared.core-IU-262.11879.100" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.11879.100" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4827c510-fee2-434d-90ed-f51db8844aa1" name="Changes" comment="" />
+      <created>1794170074687</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1794170074687</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
