@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="6a8c5c5d-a3bc-4078-86b9-39d2a22e9532" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ProjectDiary.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Diaries.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Diary.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Entry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/MainApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/DiariesTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test/DiaryTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000000045082" />
+      <entry key="S30" value="1.0004145222074294" />
+      <entry key="S60" value="1.0449419499084789" />
+      <entry key="M2" value="1.513833852347066" />
+      <entry key="M5" value="3.7415117239295754" />
+      <entry key="M10" value="6.525806295344148" />
+      <entry key="M15" value="8.338542397381433" />
+      <entry key="M30" value="11.4446241390361" />
+      <entry key="H1" value="14.345177375853886" />
+      <entry key="H2" value="22.467437678332004" />
+      <entry key="H4" value="57.68281966944709" />
+      <entry key="D1" value="216.98247387840397" />
+      <entry key="W1" value="280.5616405171997" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="1.8753507570313206E-184" />
+      <entry key="M2" value="2.00817448544262E-92" />
+      <entry key="M5" value="4.344211979719824E-37" />
+      <entry key="M10" value="1.474280231669551E-18" />
+      <entry key="M15" value="2.426099656021184E-12" />
+      <entry key="M30" value="4.7340158870615704E-6" />
+      <entry key="H1" value="0.007798110956343879" />
+      <entry key="H2" value="0.3416977863894903" />
+      <entry key="H4" value="2.317589001397806" />
+      <entry key="D1" value="11.580431527328978" />
+      <entry key="W1" value="15.277418330437744" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.6973718331752027" />
+      <entry key="MS500" value="0.9304496577030154" />
+      <entry key="S2" value="0.9821395952633915" />
+      <entry key="S5" value="0.9928171898989521" />
+      <entry key="S10" value="0.9964021225919873" />
+      <entry key="S30" value="0.9991814482971093" />
+      <entry key="S60" value="1.042721737058298" />
+      <entry key="M2" value="1.5053808829597852" />
+      <entry key="M5" value="3.7282201065986347" />
+      <entry key="M10" value="6.514801406450972" />
+      <entry key="M15" value="8.329268356583873" />
+      <entry key="M30" value="11.437921297815704" />
+      <entry key="H1" value="14.348452251621728" />
+      <entry key="H2" value="22.804702674061463" />
+      <entry key="H4" value="59.99300033007757" />
+      <entry key="D1" value="228.55768952617862" />
+      <entry key="W1" value="295.83808644510566" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3MmBkJ2jYVUbzcHgeW53Z16I1U8" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "JUnit.DiariesTest.executor": "Coverage",
+    "JUnit.DiariesTest.testThatICanAddADiary.executor": "Run",
+    "JUnit.DiaryTest.executor": "Run",
+    "JUnit.DiaryTest.testThatICanLockMyDiary.executor": "Run",
+    "JUnit.DiaryTest.testThatICanOnlyUnlockMyDiary_IfPasswordIsCorrect.executor": "Run",
+    "JUnit.DiaryTest.testThatICreateAnEntryAndNumberOfEntriesIncreases.executor": "Run",
+    "JUnit.DiaryTest.testThatI_CreateAnEntryAndTheSizeIncreases.executor": "Run",
+    "JUnit.DiaryTest.testThatWhenPasswordIsIncorrect_MyDiaryRemainsLocked.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "true",
+    "Repository.Attach.JavaDocs": "true",
+    "Repository.Attach.Sources": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/semi/IdeaProjects/ProjectIdea/src/Main.java"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.DiariesTest">
+    <configuration name="DiariesTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="ProjectDiary" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="DiariesTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DiariesTest.testThatICanAddADiary" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="ProjectDiary" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="DiariesTest" />
+      <option name="METHOD_NAME" value="testThatICanAddADiary" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DiaryTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="ProjectDiary" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="DiaryTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DiaryTest.testThatICanLockMyDiary" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="ProjectDiary" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="DiaryTest" />
+      <option name="METHOD_NAME" value="testThatICanLockMyDiary" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DiaryTest.testThatWhenPasswordIsIncorrect_MyDiaryRemainsLocked" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="ProjectDiary" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="DiaryTest" />
+      <option name="METHOD_NAME" value="testThatWhenPasswordIsIncorrect_MyDiaryRemainsLocked" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="ProjectDiary" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="ProjectDiary" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.DiariesTest" />
+        <item itemvalue="JUnit.DiariesTest.testThatICanAddADiary" />
+        <item itemvalue="JUnit.DiaryTest" />
+        <item itemvalue="JUnit.DiaryTest.testThatICanLockMyDiary" />
+        <item itemvalue="JUnit.DiaryTest.testThatWhenPasswordIsIncorrect_MyDiaryRemainsLocked" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2df11533d9fe-intellij.indexing.shared.core-IU-262.11879.100" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.11879.100" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6a8c5c5d-a3bc-4078-86b9-39d2a22e9532" name="Changes" comment="" />
+      <created>1795946009243</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795946009243</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/ProjectIdea$DiariesTest.ic" NAME="DiariesTest Coverage Results" MODIFIED="1795992744228" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+    <SUITE FILE_PATH="coverage/ProjectIdea$DiaryTest_testThatICanOnlyUnlockMyDiary_IfPasswordIsCorrect.ic" NAME="DiaryTest.testThatICanOnlyUnlockMyDiary_IfPasswordIsCorrect Coverage Results" MODIFIED="1795953573218" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+  </component>
+</project>
